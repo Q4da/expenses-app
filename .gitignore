@@ -66,3 +66,9 @@ coverage/
 .vscode/
 *.swp
 *~
+
+# Local Telegram bot state
+.expenses.json
+.expenses-*
+.expense-bot.lock
+.expense-bot.pid
